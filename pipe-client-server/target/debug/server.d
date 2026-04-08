@@ -1,0 +1,1 @@
+/home/bigz/projects/task_manager/pipe-client-server/target/debug/server: /home/bigz/projects/task_manager/pipe-client-server/src/bin/server.rs /home/bigz/projects/task_manager/pipe-client-server/src/lib.rs
